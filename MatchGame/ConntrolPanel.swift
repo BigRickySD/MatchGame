@@ -34,7 +34,7 @@ struct ControlPanel: View {
                 Spacer()
 
                 Button("Shuffle") {
-                    withAnimation(.easeInOut(duration: 0.35)) {
+                    withAnimation(.easeInOut(duration: 0.15)) {
                         gameViewModel.shuffleCards()
                     }
                 }
